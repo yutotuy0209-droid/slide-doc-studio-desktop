@@ -1,4 +1,17 @@
-# Slide & Doc Studio Desktop 0.2.0
+# エネポ WPF版
+
+Windows x64向けのC#版です．[配布ZIP](./Enepo-WPF-win-x64.zip) をダウンロードして展開し，Enepo.exe を起動してください．[.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0) が必要です．ルートの旧版とは独立して動作します．
+
+- PPTXまたはNPTXを開き，上下キーで移動します．本文や表セルはダブルクリックかF2で編集します．Ctrl+Zで取り消し，Ctrl+Yでやり直します．
+- 「位置・寸法」で文字枠やグラフを調整できます．「折れ線グラフ」には見出しを除いた項目名と数値の2列を貼り付けます．1系列，等間隔の横軸です．
+- 「右に資料を開く」でWordやPPTXのテキストを参照できます．Ctrl+Cで選択範囲の文字をコピーします．
+- Ctrl+Sで別名のNPTXを保存し，「PPTX 出力」で発表用に書き出します．元の資料を含む形式なので，NPTXの共有時には元資料の内容にも注意してください．
+
+表示は簡易版です．写真は枠で示します．複雑な書式や既存グラフの再現，PowerPointでの表示は未検証です．上書きと自動保存は行いません．
+
+ソースは [wpf](./wpf) にあります．Windowsで.NET 9 SDKを使い，リポジトリ直下から `dotnet publish wpf/Enepo.csproj -c Release -r win-x64 --self-contained false -o wpf/release` でビルドできます．
+
+## 旧版 Slide & Doc Studio Desktop 0.2.0
 
 論文や仕事の下書きを端末の中だけで扱う、ブラウザ不要のデスクトップアプリ試作です。WebView、開発サーバー、外部AIは起動しません。
 
